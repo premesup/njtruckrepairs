@@ -431,11 +431,39 @@
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fleet Maintenance & PM Programs", "url": "https://njtruckrepairs.com/fleet-maintenance" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DOT Inspections", "url": "https://njtruckrepairs.com/dot-inspections" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnostics & Electrical", "url": "https://njtruckrepairs.com/diagnostics-electrical" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Welding & Fabrication", "url": "https://njtruckrepairs.com/welding-fabrication" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Welding & Fabrication", "url": "https://njtruckrepairs.com/welding-fabrication" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://njtruckrepairs.com/heavy-duty-towing#service", "name": "Heavy-Duty Truck & Trailer Towing", "url": "https://njtruckrepairs.com/heavy-duty-towing" } }
     ]
   }
 }
 </script>
+
+<style>
+.home-towing{padding:44px 0;border-bottom:1px solid var(--line);background:rgba(255,255,255,.16)}
+.home-towing .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:34px;align-items:center}
+.home-towing img{width:100%;height:auto;max-height:270px;object-fit:cover;object-position:center 54%;border:1px solid var(--line)}
+.home-towing h2{font-size:clamp(26px,3.7vw,39px);line-height:1.12;margin-bottom:12px}
+.home-towing p{color:var(--steel);font-size:16px;line-height:1.6;max-width:660px}
+.home-towing .hero-ctas{margin-top:20px}
+@media(max-width:700px){.home-towing{padding:32px 0}.home-towing .wrap{grid-template-columns:1fr;gap:22px}.home-towing img{max-height:none}}
+</style>
+
+<style>
+.mobile-towing-nav{display:none}
+.towing-footer-link{font-weight:600;text-decoration:underline;margin-right:18px}
+@media(max-width:1180px){
+  .mobile-towing-nav{display:block;text-align:center;border-top:1px solid var(--line);padding:6px 12px;font-size:13px;font-weight:600;color:var(--red)}
+}
+@media(max-width:640px){
+  nav .wrap{flex-wrap:wrap;gap:8px;padding:12px 16px}
+  nav .brand-text .l1{white-space:normal;font-size:14px}
+  nav .brand-text .l2{font-size:10px;letter-spacing:.04em}
+  nav .brand-link{max-width:100%}
+  nav .nav-links{gap:8px}
+  nav .mobile-careers{margin-left:0;font-size:12px}
+  nav .nav-cta{padding:6px 10px;font-size:12px}
+}
+</style>
 </head>
 <body>
 
@@ -462,6 +490,7 @@
             <a href="/major-mechanical-repair">Major Mechanical Repair</a>
             <a href="/minor-mechanical-repair">Small Mechanical Repair</a>
             <a href="/diagnostics-electrical">Diagnostics &amp; Electrical</a>
+            <a href="/heavy-duty-towing">Heavy-Duty Towing</a>
           </div>
           <div class="dd-group">
             <div class="dd-group-title">Trailer &amp; Reefer</div>
@@ -485,6 +514,7 @@
     </div>
   <a class="mobile-careers" href="/careers">We’re Hiring →</a>
 </div>
+<div class="mobile-towing-nav"><a href="/heavy-duty-towing">Heavy-Duty Towing →</a></div>
 </nav>
 
 <section class="hero">
@@ -510,6 +540,19 @@
     <div><div class="hm-label">Address</div><div class="hm-value">379 County Rd, Cliffwood, NJ 07721</div></div>
     <div><div class="hm-label">Hours</div><div class="hm-value">Mon–Fri 8–6 · Sat 9–2</div></div>
     <div><div class="hm-label">Phone</div><div class="hm-value">(732) 970-7334</div></div>
+  </div>
+</section>
+
+
+<section class="home-towing" aria-labelledby="home-towing-title">
+  <div class="wrap">
+    <a href="/heavy-duty-towing" aria-label="Learn about heavy-duty towing"><img src="/images/heavy-duty-tow-truck-cliffwood-nj.webp" width="1600" height="1200" loading="lazy" alt="Our own heavy-duty tow truck at Commercial Truck Restoration &amp; Repair in Cliffwood, NJ"></a>
+    <div>
+      <div class="sec-eyebrow">Now available · In-house towing</div>
+      <h2 id="home-towing-title">Heavy-duty truck &amp; trailer towing</h2>
+      <p>Truck broke down or trailer needs repairs? We can now pick up semi-trucks and semi-trailers from up to 100 miles away and bring them directly to our Cliffwood repair facility. From pickup to repair, one company handles it in-house.</p>
+      <div class="hero-ctas"><a class="btn btn-primary" href="/heavy-duty-towing">View Towing Service</a><a class="btn btn-outline" href="tel:+17329707334">Call for Availability</a></div>
+    </div>
   </div>
 </section>
 
@@ -596,6 +639,7 @@
       <div class="work-row"><div class="work-num">09</div><div class="work-name"><a href="/dot-inspections">DOT Inspections</a></div><div class="work-desc">Keep your fleet compliant and on the road.</div></div>
       <div class="work-row"><div class="work-num">10</div><div class="work-name"><a href="/diagnostics-electrical">Diagnostics &amp; Electrical</a></div><div class="work-desc">Volvo, Cummins, Detroit, WABCO, Bendix &amp; all major systems.</div></div>
       <div class="work-row"><div class="work-num">11</div><div class="work-name"><a href="/welding-fabrication">Welding &amp; Fabrication</a></div><div class="work-desc">Steel, aluminum &amp; stainless repairs and custom work.</div></div>
+      <div class="work-row"><div class="work-num">12</div><div class="work-name"><a href="/heavy-duty-towing">Heavy-Duty Truck &amp; Trailer Towing</a></div><div class="work-desc">In-house pickup from up to 100 miles away directly to our Cliffwood repair shop.</div></div>
     </div>
   </div>
 </section>
@@ -781,7 +825,7 @@
     <p>© 2026 Commercial Truck Restoration &amp; Repair — 379 County Rd, Cliffwood, NJ 07721</p>
     <p><a href="https://www.facebook.com/njtruckrepairs/" target="_blank" rel="noopener noreferrer" style="opacity:0.8;">Facebook</a> &nbsp;·&nbsp; (732) 970-7334</p>
   </div>
-<div class="wrap" style="padding:0 32px 19px;font-size:13px;"><a class="careers-footer-link" href="/careers">Careers — Diesel Mechanics Wanted →</a></div>
+<div class="wrap" style="padding:0 32px 19px;font-size:13px;"><a class="towing-footer-link" href="/heavy-duty-towing">Heavy-Duty Truck &amp; Trailer Towing</a> <a class="careers-footer-link" href="/careers">Careers — Diesel Mechanics Wanted →</a></div>
 </footer>
 
 <script>
